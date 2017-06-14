@@ -24,3 +24,15 @@ message HelloResponse {
 }
 
 ```
+
+To compile your protobuf file, update the file CMakeLists.txt : 
+ - after line 31 section add the new protobuf file in a variable: 
+
+``` set(PROTO_FILE_HELLO ${CMAKE_CURRENT_SOURCE_DIR}/protos/helloworld.proto) ```
+
+ - at line 34 and 35 add your file variable at the end of the functions protobuf_generate_cpp and grpc_generate_cpp: 
+
+```
+protobuf_generate_cpp(PROTO_SRCS PROTO_HDRS ${PROTO_SRC_DIR} ${PROTO_FILE_HCFI} ${PROTO_FILE_HELLO})
+grpc_generate_cpp(GRPC_SRCS GRPC_HDRS ${PROTO_SRC_DIR} ${PROTO_FILE_HCFI} ${PROTO_FILE_HELLO})
+```
