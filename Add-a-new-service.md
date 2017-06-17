@@ -45,3 +45,7 @@ Now we need to implement the new service. Add the .h and the .cpp file in the fo
 
 For the example we add HelloWorld.h and HelloWorld.cpp <br>
 The new service extends the service class generated and located in protoClassServer/_<name_of_proto_file>_.grpc.pb.h 
+
+example files : 
+ - [HelloWorld.cpp file](https://github.com/geoffreyp/OperationalResearchWebAPI/blob/documentation/add_a_new_service/grpcServices/HelloWorld.cpp) <br>
+ - [HelloWorld.h file](https://github.com/geoffreyp/OperationalResearchWebAPI/blob/documentation/add_a_new_service/grpcServices/HelloWorld.h)
