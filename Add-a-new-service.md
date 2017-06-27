@@ -49,3 +49,15 @@ The new service extends the service class generated and located in protoClassSer
 example files : 
  - [HelloWorld.cpp file](https://github.com/geoffreyp/OperationalResearchWebAPI/blob/documentation/add_a_new_service/grpcServices/HelloWorld.cpp) <br>
  - [HelloWorld.h file](https://github.com/geoffreyp/OperationalResearchWebAPI/blob/documentation/add_a_new_service/grpcServices/HelloWorld.h)
+
+## 3. Register the new service
+
+We need now to register the new service in the server.cpp file.
+
+Include the service : `#include "grpcServices/HelloWorld.h" `
+
+Instantiate the service : `HelloWorld helloWorldService; `
+
+And finally register the service by using the serverBuilder method :  `builder.RegisterService(&helloWorldService); `
+
+Example file : [Server.cpp](https://github.com/geoffreyp/OperationalResearchWebAPI/blob/documentation/add_a_new_service/server.cpp)
