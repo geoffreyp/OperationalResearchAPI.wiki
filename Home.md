@@ -10,17 +10,3 @@ De nombreuses entreprises ont maintenant besoin d’optimiser des services ou de
 - elle évite le déploiement une application côté client, — elle reporte le coût du calcul côté client,
 - elle permet aussi au serveur d’enregistrer les performances d’algorithmes sur un grand ensemble de problèmes d’optimisation afin de les améliorer par la suite.
 
-
-# Travail à réaliser
-
-Les deux principaux défis technologiques de ce projet consistent à définir le protocole de communication et le stockage des solutions candidates évaluées. Les communications pourront être définies à l’aide du protocole de communication protobuf qui permet de définir un message. Les quantités de données envisagées sont potentiellement très importantes et très certainement non structurées. Une base de données de type nosql est donc envisagée. Les étapes du travail sont les suivantes :
-
-- Réaliser le protocole de communication à l’aide de protobuf.
-- Réaliser une base de données nosql pouvant stocker l’ensemble des informations de l’optimisation.
-- Réaliser un serveur organisant le service ente l’algorithme d’optimisation et le client.
-- Réaliser un scénario de test minimal avec un algorithme d’optimisation simple côté serveur et une fonction à optimiser simple côté client.
-A noter que le sujet est suffisamment ouvert pour que les étudiants puissent proposer leur propre approche, qui pourra si le temps le permet d’ajouter une composante d’apprentissage à ce problème.
-
-# Compétences et outils
-
-Les compétences sont essentiellement autour des bases de données, des services web, et de l’enseignement de Recherche Opérationnelle.
