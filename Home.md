@@ -1,3 +1,5 @@
+La documentation est compatible avec [la version Beta 0.1](https://github.com/geoffreyp/OperationalResearchWebAPI/releases/tag/v0.1)
+
 # Contexte
 
 Le but de ce projet est de proposer un service d’optimisation à travers le web.
